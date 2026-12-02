@@ -1,0 +1,7 @@
+{
+  "name": "quadchess",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node quadchess.mjs"
+  }
+}
